@@ -1,8 +1,17 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+# Mehmet Ak — Personal CV + AI Blog
 
-First, run the development server:
+Modern, backend'siz kişisel CV ve blog sitesi.
+
+## Sayfalar
+
+- `/` — CV (Hakkımda, Deneyim, Yetenekler, Eğitim, Sertifikalar, Diller, Hobiler, İletişim)
+- `/blog` — Blog listesi (Markdown tabanlı)
+- `/blog/[slug]` — Blog yazısı
+- `/projects` — Proje vitrini
+
+## Kurulum
 
 ```bash
 npm run dev
